@@ -28,3 +28,4 @@
 2025-02-09 07:31:51 adjust timeout
 2025-10-24 11:57:05 update scripts
 2025-05-29 23:22:32 merge branch
+2025-07-28 08:40:45 fix compatibility
