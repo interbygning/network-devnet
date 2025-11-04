@@ -77,3 +77,4 @@
 2025-03-19 12:06:34 clean project structure
 2025-09-02 00:17:06 fix encoding issue
 2025-01-01 08:25:11 stabilize build
+2025-11-04 10:29:54 remove deprecated code
